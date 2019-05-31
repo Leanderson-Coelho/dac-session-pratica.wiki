@@ -1,4 +1,4 @@
-- [ ] Modelagem da pagina Listar Cliente
+- [x] Modelagem da pagina Listar Cliente
 - [ ] Modelagem da pagina de Buscar por Cpf do Cliente
 - [ ] Modelagem da pagina da Nova Venda
 - [ ] Modelagem da pagina de Listagem dos produtos cadastrados
